@@ -346,6 +346,7 @@
       <file href="content/i18n/sq/video/sl_qz004.mp4"/>
       <file href="content/i18n/sq/timecode/timecode_output.json"/>
       <file href="content/i18n/sq/audio/adt_any_ok.mp3"/>
+      <file href="content/i18n/sq/audio/adt_continue.mp3"/>
       <file href="content/i18n/sq/audio/adt_dielli.mp3"/>
       <file href="content/i18n/sq/audio/adt_dita.mp3"/>
       <file href="content/i18n/sq/audio/adt_false.mp3"/>
@@ -361,6 +362,11 @@
       <file href="content/i18n/sq/audio/adt_how_write.mp3"/>
       <file href="content/i18n/sq/audio/adt_imprint.mp3"/>
       <file href="content/i18n/sq/audio/adt_learn.mp3"/>
+      <file href="content/i18n/sq/audio/adt_part_1_2.mp3"/>
+      <file href="content/i18n/sq/audio/adt_part_1_3.mp3"/>
+      <file href="content/i18n/sq/audio/adt_part_2_2.mp3"/>
+      <file href="content/i18n/sq/audio/adt_part_2_3.mp3"/>
+      <file href="content/i18n/sq/audio/adt_part_3_3.mp3"/>
       <file href="content/i18n/sq/audio/adt_prof1.mp3"/>
       <file href="content/i18n/sq/audio/adt_prof2.mp3"/>
       <file href="content/i18n/sq/audio/adt_prof3.mp3"/>

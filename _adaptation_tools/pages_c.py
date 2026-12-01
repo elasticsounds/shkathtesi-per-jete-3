@@ -124,8 +124,8 @@ for part in range(3):
         picks += choice(item, legend, [(v, f'pg026_n{o:04d}') for v, o in zip('abc', opts)])
     page(f'pg026_sec{part + 1:03d}', 'activity_true_false', f'Luajmë “profesionesh”: zgjidh profesionin ({part + 1} nga 3)', f'''
 {crumb(TH2, L24)}
-{rubric('turn', 'pg026_n0004')}
-{task('pg026_n0006', '<p class="bk-soft">' + s('pg026_n0007') + '</p>', p('pg026_ac001'))}
+{rubric('turn', 'pg026_n0004', part=(part + 1, 3))}
+{task('pg026_n0006', ('<p class="bk-soft">' + s('pg026_n0007') + '</p>') if part == 0 else p('adt_continue'), p('pg026_ac001'))}
 {how('adt_how_choose')}
 <div class="bk-picks">
 {picks}</div>''', 26, scripts=answers_script(key))
@@ -170,8 +170,8 @@ for part, zone_order in ((0, [1, 3, 0, 2]), (1, [2, 0, 3, 1])):
                                f'<div class="dropzone-slot bk-slot" id="z{j}"></div></div>\n')
     page(f'pg028_sec{part + 1:03d}', 'activity_matching', f'Luajmë “profesionesh”: kush e tha? ({part + 1} nga 2)', f'''
 {crumb(TH2, L24)}
-{rubric('home', 'pg028_n0004')}
-{task('pg028_n0006', '<p class="bk-soft">' + s('pg028_n0007') + ' ' + s('pg028_n0008') + '</p>', p('pg028_ac001'))}
+{rubric('home', 'pg028_n0004', part=(part + 1, 2))}
+{task('pg028_n0006', ('<p class="bk-soft">' + s('pg028_n0007') + ' ' + s('pg028_n0008') + '</p>') if part == 0 else p('adt_continue'), p('pg028_ac001'))}
 <h2>{s('pg028_n0010')}</h2>
 {how('adt_how_match')}
 <div class="bk-pool" role="group" aria-label="{esc(tx('adt_cards'))}">

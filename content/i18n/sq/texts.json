@@ -3391,5 +3391,11 @@
   "pg016_ac027": "rozë",
   "pg016_ac028": "kafe",
   "pg016_ac029": "gri",
-  "pg016_ac030": "e bardhë"
+  "pg016_ac030": "e bardhë",
+  "adt_continue": "Vazhdo veprimtarinë nga faqja e mëparshme.",
+  "adt_part_1_2": "Pjesa 1 nga 2",
+  "adt_part_2_2": "Pjesa 2 nga 2",
+  "adt_part_1_3": "Pjesa 1 nga 3",
+  "adt_part_2_3": "Pjesa 2 nga 3",
+  "adt_part_3_3": "Pjesa 3 nga 3"
 }

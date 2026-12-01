@@ -72,6 +72,12 @@
   padding: .7rem 1.1rem; border-radius: .9rem; color: #fff; font-size: 1.6rem;
 }
 .bk-rubric::before { font-size: 1.5rem; line-height: 1; }
+/* "Pjesa 2 nga 3": shown when one activity is split over several screens */
+.bk .bk-rubric { flex-wrap: wrap; }
+.bk-part {
+  margin-left: auto; padding: .2rem .8rem; border-radius: 999px; white-space: nowrap;
+  background: #fff; color: #1f2937; font-size: 1.05rem; font-weight: 700; line-height: 1.4;
+}
 .bk-rubric--turn { background: var(--lime); }
 .bk-rubric--turn::before { content: "✏️"; }
 .bk-rubric--class { background: var(--navy); }

@@ -51,7 +51,13 @@ def crumb(*ids):
     # and the theme/lesson line would otherwise be spoken again on every page.
     return '<p class="bk-crumb">' + ''.join(f'<span>{esc(tx(i))}</span>' for i in ids) + '</p>'
 
-def rubric(kind, i):
+def rubric(kind, i, part=None):
+    """Page heading. part=(k, n) adds a visible "Pjesa k nga n" label for an activity split over several screens."""
+    if part:
+        k, n = part
+        pid = new(f'adt_part_{k}_{n}', f'Pjesa {k} nga {n}')
+        return (f'<h1 class="bk-rubric bk-rubric--{kind}"><span data-id="{i}">{esc(tx(i))}</span>'
+                f'<span class="bk-part" data-id="{pid}">{esc(tx(pid))}</span></h1>')
     return f'<h1 class="bk-rubric bk-rubric--{kind}" data-id="{i}">{esc(tx(i))}</h1>'
 
 def lesson_title(num_id, title_id):

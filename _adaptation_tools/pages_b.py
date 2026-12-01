@@ -213,7 +213,7 @@ page('pg018_sec001', 'boxed_text', 'Dita e Dielli bisedojnë për profesionet: l
 {info(paras([n(17, 33, 34), n(17, 35), n(17, 36), n(18, 5)]))}''', 18, role='article')
 
 new('pg018_ac001', 'Vendos emrin e profesionit poshtë figurës së duhur.')
-def match_page(sid, title, people, base, first):
+def match_page(sid, title, people, base, first, part):
     key, chips, zones = {}, '', ''
     order = [2, 4, 0, 3, 1]  # chips are shown in a different order from the pictures
     for j, (c, name, alt) in enumerate(people):
@@ -226,26 +226,26 @@ def match_page(sid, title, people, base, first):
         chips += f'<div class="activity-item bk-chip" data-activity-item="p{c}">{s(i)}</div>\n'
     page(sid, 'activity_matching', title, f'''
 {crumb(TH2, *M1)}
-{rubric('class', 'pg018_n0009')}
-{task('pg018_n0011', p('pg018_n0012'), p('pg018_ac001'))}
+{rubric('class', 'pg018_n0009', part=(part, 2))}
+{task('pg018_n0011', p('pg018_n0012') if part == 1 else p('adt_continue'), p('pg018_ac001'))}
 {how('adt_how_match')}
 <div class="bk-pool" role="group" aria-label="{esc(tx('adt_cards'))}">
 {chips}</div>
 <div class="bk-zones">
 {zones}</div>''', 18, attrs=f" data-correct-answers='{json.dumps(key)}'", scripts=answers_script(key))
 
-match_page('pg018_sec002', 'Dita e Dielli bisedojnë për profesionet: emërto profesionet (1)', [
+match_page('pg018_sec002', 'Dita e Dielli bisedojnë për profesionet: emërto profesionet (1 nga 2)', [
     ('a', 'menaxher', 'Burrë me kostum dhe kravatë, me një çantë pune në dorë.'),
     ('b', 'ndërtues', 'Punëtor me helmetë të verdhë mbrojtëse, që mban një plan pune.'),
     ('c', 'kuzhiniere', 'Grua me kapelë të bardhë kuzhine dhe përparëse, që mban një tabaka me ushqim.'),
     ('d', 'mësues', 'Burrë me syze, që mban një shkop tregues dhe një glob.'),
-    ('e', 'infermiere', 'Grua me uniformë të bardhë, me kapelë me kryq të kuq dhe një shiringë në dorë.')], 'pg018_im002', 2)
-match_page('pg018_sec003', 'Dita e Dielli bisedojnë për profesionet: emërto profesionet (2)', [
+    ('e', 'infermiere', 'Grua me uniformë të bardhë, me kapelë me kryq të kuq dhe një shiringë në dorë.')], 'pg018_im002', 2, 1)
+match_page('pg018_sec003', 'Dita e Dielli bisedojnë për profesionet: emërto profesionet (2 nga 2)', [
     ('a', 'polic', 'Burrë me këmishë të kaltër, kravatë dhe kapelë me stemë.'),
     ('b', 'pilot', 'Burrë me uniformë blu të errët me kopsa të arta dhe kapelë me strehë.'),
     ('c', 'zjarrfikës', 'Burrë me uniformë portokalli me shirita të verdhë dhe helmetë të kuqe.'),
     ('d', 'pastrues', 'Punëtor me kominoshe të kaltra dhe kapelë, që mban një shishe me spërkatës dhe një leckë.'),
-    ('e', 'piktore', 'Grua me përparëse, që mban një penel dhe një paletë me ngjyra.')], 'pg018_im003', 7)
+    ('e', 'piktore', 'Grua me përparëse, që mban një penel dhe një paletë me ngjyra.')], 'pg018_im003', 7, 2)
 
 page('pg018_sec004', 'activity_open_ended_answer', 'Dita e Dielli bisedojnë për profesionet: fol për profesionet', f'''
 {crumb(TH2, *M1)}

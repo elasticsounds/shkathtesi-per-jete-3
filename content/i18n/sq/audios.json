@@ -1,5 +1,6 @@
 {
   "adt_any_ok": "adt_any_ok.mp3",
+  "adt_continue": "adt_continue.mp3",
   "adt_dielli": "adt_dielli.mp3",
   "adt_dita": "adt_dita.mp3",
   "adt_false": "adt_false.mp3",
@@ -15,6 +16,11 @@
   "adt_how_write": "adt_how_write.mp3",
   "adt_imprint": "adt_imprint.mp3",
   "adt_learn": "adt_learn.mp3",
+  "adt_part_1_2": "adt_part_1_2.mp3",
+  "adt_part_1_3": "adt_part_1_3.mp3",
+  "adt_part_2_2": "adt_part_2_2.mp3",
+  "adt_part_2_3": "adt_part_2_3.mp3",
+  "adt_part_3_3": "adt_part_3_3.mp3",
   "adt_prof1": "adt_prof1.mp3",
   "adt_prof2": "adt_prof2.mp3",
   "adt_prof3": "adt_prof3.mp3",

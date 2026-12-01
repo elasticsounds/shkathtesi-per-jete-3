@@ -4,6 +4,7 @@ from lib import *
 # ---------- Shared strings ----------
 new('adt_think', 'Mendo dhe përgjigju')
 new('adt_help', 'Ndihmë: si të punoj?')
+new('adt_continue', 'Vazhdo veprimtarinë nga faqja e mëparshme.')
 new('adt_learn', 'Lexo dhe mëso')
 new('adt_reread', 'Lexo përsëri tregimin')
 new('adt_reset', 'Fshi përgjigjet e mia')
