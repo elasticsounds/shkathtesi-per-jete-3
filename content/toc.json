@@ -7,6 +7,13 @@
     "level": 1
   },
   {
+    "section_id": "pg002_sec001",
+    "href": "pg002_sec001.html",
+    "title": "Të dhëna për botimin",
+    "chapter_id": "adt_imprint",
+    "level": 1
+  },
+  {
     "section_id": "pg003_sec001",
     "href": "pg003_sec001.html",
     "title": "Hyrje",
@@ -17,6 +24,13 @@
     "section_id": "pg004_sec001",
     "href": "pg004_sec001.html",
     "title": "Përmbajtja",
+    "chapter_id": "pg004_n0002",
+    "level": 1
+  },
+  {
+    "section_id": "pg005_sec001",
+    "href": "pg005_sec001.html",
+    "title": "Përmbajtja (vazhdim)",
     "chapter_id": "pg004_n0002",
     "level": 1
   },
@@ -35,6 +49,27 @@
     "level": 2
   },
   {
+    "section_id": "pg006_sec002",
+    "href": "pg006_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg006_sec003",
+    "href": "pg006_sec003.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg007_sec001",
+    "href": "pg007_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
+  },
+  {
     "section_id": "pg007_sec002",
     "href": "pg007_sec002.html",
     "title": "Tani radhën e ke ti",
@@ -49,11 +84,25 @@
     "level": 3
   },
   {
+    "section_id": "qz001",
+    "href": "qz001.html",
+    "title": "Kuiz",
+    "chapter_id": "adt_quiz",
+    "level": 3
+  },
+  {
     "section_id": "pg008_sec001",
     "href": "pg008_sec001.html",
     "title": "2. Dita dhe Dielli në punëtori",
     "chapter_id": "pg004_n0010",
     "level": 2
+  },
+  {
+    "section_id": "pg008_sec002",
+    "href": "pg008_sec002.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
   },
   {
     "section_id": "pg009_sec001",
@@ -75,6 +124,20 @@
     "title": "3. Dita dhe lulja e veçantë",
     "chapter_id": "pg004_n0013",
     "level": 2
+  },
+  {
+    "section_id": "pg011_sec002",
+    "href": "pg011_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg012_sec001",
+    "href": "pg012_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
   },
   {
     "section_id": "pg012_sec002",
@@ -103,6 +166,13 @@
     "title": "4. Dita dhe Dielli i përshtaten stilit tuaj (Përsëritje)",
     "chapter_id": "pg004_n0016",
     "level": 2
+  },
+  {
+    "section_id": "pg014_sec002",
+    "href": "pg014_sec002.html",
+    "title": "Tani radhën e ke ti",
+    "chapter_id": "pg015_n0003",
+    "level": 3
   },
   {
     "section_id": "pg015_sec001",
@@ -140,8 +210,36 @@
     "level": 2
   },
   {
+    "section_id": "pg017_sec002",
+    "href": "pg017_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg018_sec001",
+    "href": "pg018_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
+  },
+  {
     "section_id": "pg018_sec002",
     "href": "pg018_sec002.html",
+    "title": "Puno në klasë (1 nga 2)",
+    "chapter_id": "pg018_n0009",
+    "level": 3
+  },
+  {
+    "section_id": "pg018_sec003",
+    "href": "pg018_sec003.html",
+    "title": "Puno në klasë (2 nga 2)",
+    "chapter_id": "pg018_n0009",
+    "level": 3
+  },
+  {
+    "section_id": "pg018_sec004",
+    "href": "pg018_sec004.html",
     "title": "Puno në klasë",
     "chapter_id": "pg018_n0009",
     "level": 3
@@ -159,6 +257,20 @@
     "title": "2. Nëna e Dritës është mjeke",
     "chapter_id": "pg004_n0025",
     "level": 2
+  },
+  {
+    "section_id": "pg019_sec002",
+    "href": "pg019_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg020_sec001",
+    "href": "pg020_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
   },
   {
     "section_id": "pg020_sec002",
@@ -180,6 +292,20 @@
     "title": "3. Kur të rritem do të bëhem",
     "chapter_id": "pg004_n0028",
     "level": 2
+  },
+  {
+    "section_id": "pg022_sec002",
+    "href": "pg022_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg022_sec003",
+    "href": "pg022_sec003.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
   },
   {
     "section_id": "pg023_sec001",
@@ -212,7 +338,21 @@
   {
     "section_id": "pg026_sec001",
     "href": "pg026_sec001.html",
-    "title": "Tani radhën e ke ti",
+    "title": "Tani radhën e ke ti (1 nga 3)",
+    "chapter_id": "pg026_n0004",
+    "level": 3
+  },
+  {
+    "section_id": "pg026_sec002",
+    "href": "pg026_sec002.html",
+    "title": "Tani radhën e ke ti (2 nga 3)",
+    "chapter_id": "pg026_n0004",
+    "level": 3
+  },
+  {
+    "section_id": "pg026_sec003",
+    "href": "pg026_sec003.html",
+    "title": "Tani radhën e ke ti (3 nga 3)",
     "chapter_id": "pg026_n0004",
     "level": 3
   },
@@ -226,7 +366,14 @@
   {
     "section_id": "pg028_sec001",
     "href": "pg028_sec001.html",
-    "title": "Puno në shtëpi",
+    "title": "Puno në shtëpi (1 nga 2)",
+    "chapter_id": "pg028_n0004",
+    "level": 3
+  },
+  {
+    "section_id": "pg028_sec002",
+    "href": "pg028_sec002.html",
+    "title": "Puno në shtëpi (2 nga 2)",
     "chapter_id": "pg028_n0004",
     "level": 3
   },
@@ -245,6 +392,20 @@
     "level": 2
   },
   {
+    "section_id": "pg029_sec002",
+    "href": "pg029_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg030_sec001",
+    "href": "pg030_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
+  },
+  {
     "section_id": "pg030_sec002",
     "href": "pg030_sec002.html",
     "title": "Puno në klasë",
@@ -259,11 +420,32 @@
     "level": 3
   },
   {
+    "section_id": "qz002",
+    "href": "qz002.html",
+    "title": "Kuiz",
+    "chapter_id": "adt_quiz",
+    "level": 3
+  },
+  {
     "section_id": "pg032_sec001",
     "href": "pg032_sec001.html",
     "title": "2. Unë ndihmoj në familje",
     "chapter_id": "pg004_n0040",
     "level": 2
+  },
+  {
+    "section_id": "pg032_sec002",
+    "href": "pg032_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg033_sec001",
+    "href": "pg033_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
   },
   {
     "section_id": "pg033_sec002",
@@ -301,6 +483,20 @@
     "level": 2
   },
   {
+    "section_id": "pg035_sec002",
+    "href": "pg035_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg035_sec003",
+    "href": "pg035_sec003.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
+  },
+  {
     "section_id": "pg036_sec001",
     "href": "pg036_sec001.html",
     "title": "Puno në klasë",
@@ -310,6 +506,13 @@
   {
     "section_id": "pg036_sec002",
     "href": "pg036_sec002.html",
+    "title": "Puno në shtëpi",
+    "chapter_id": "pg036_n0022",
+    "level": 3
+  },
+  {
+    "section_id": "pg036_sec003",
+    "href": "pg036_sec003.html",
     "title": "Puno në shtëpi",
     "chapter_id": "pg036_n0022",
     "level": 3
@@ -327,6 +530,20 @@
     "title": "2. Dielli pastron shtëpinë",
     "chapter_id": "pg005_n0008",
     "level": 2
+  },
+  {
+    "section_id": "pg038_sec002",
+    "href": "pg038_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg039_sec001",
+    "href": "pg039_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
   },
   {
     "section_id": "pg039_sec002",
@@ -350,10 +567,31 @@
     "level": 2
   },
   {
+    "section_id": "pg040_sec002",
+    "href": "pg040_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg041_sec001",
+    "href": "pg041_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
+  },
+  {
     "section_id": "pg041_sec002",
     "href": "pg041_sec002.html",
     "title": "Puno në shtëpi",
     "chapter_id": "pg041_n0011",
+    "level": 3
+  },
+  {
+    "section_id": "qz003",
+    "href": "qz003.html",
+    "title": "Kuiz",
+    "chapter_id": "adt_quiz",
     "level": 3
   },
   {
@@ -362,6 +600,20 @@
     "title": "4. Kujdes, këtu punohet!",
     "chapter_id": "pg005_n0014",
     "level": 2
+  },
+  {
+    "section_id": "pg042_sec002",
+    "href": "pg042_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg043_sec001",
+    "href": "pg043_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
   },
   {
     "section_id": "pg043_sec002",
@@ -383,6 +635,20 @@
     "title": "5. Udhëtimi i çuditshëm i Ditës",
     "chapter_id": "pg005_n0017",
     "level": 2
+  },
+  {
+    "section_id": "pg044_sec002",
+    "href": "pg044_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg045_sec001",
+    "href": "pg045_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
   },
   {
     "section_id": "pg045_sec002",
@@ -413,6 +679,20 @@
     "level": 2
   },
   {
+    "section_id": "pg046_sec002",
+    "href": "pg046_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg047_sec001",
+    "href": "pg047_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
+  },
+  {
     "section_id": "pg047_sec002",
     "href": "pg047_sec002.html",
     "title": "Puno në klasë",
@@ -434,10 +714,31 @@
     "level": 2
   },
   {
+    "section_id": "pg049_sec002",
+    "href": "pg049_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg050_sec001",
+    "href": "pg050_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
+  },
+  {
     "section_id": "pg050_sec002",
     "href": "pg050_sec002.html",
     "title": "Puno në klasë",
     "chapter_id": "pg050_n0015",
+    "level": 3
+  },
+  {
+    "section_id": "pg051_sec001",
+    "href": "pg051_sec001.html",
+    "title": "Puno në klasë",
+    "chapter_id": "pg051_n0005",
     "level": 3
   },
   {
@@ -455,10 +756,38 @@
     "level": 2
   },
   {
+    "section_id": "pg052_sec002",
+    "href": "pg052_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg053_sec001",
+    "href": "pg053_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
+  },
+  {
     "section_id": "pg053_sec002",
     "href": "pg053_sec002.html",
     "title": "Puno në klasë",
     "chapter_id": "pg053_n0008",
+    "level": 3
+  },
+  {
+    "section_id": "pg053_sec003",
+    "href": "pg053_sec003.html",
+    "title": "Puno në klasë",
+    "chapter_id": "pg053_n0008",
+    "level": 3
+  },
+  {
+    "section_id": "qz004",
+    "href": "qz004.html",
+    "title": "Kuiz",
+    "chapter_id": "adt_quiz",
     "level": 3
   },
   {
@@ -467,6 +796,20 @@
     "title": "4. Piknik në natyrë",
     "chapter_id": "pg005_n0032",
     "level": 2
+  },
+  {
+    "section_id": "pg054_sec002",
+    "href": "pg054_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg055_sec001",
+    "href": "pg055_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
   },
   {
     "section_id": "pg055_sec002",
@@ -497,6 +840,20 @@
     "level": 2
   },
   {
+    "section_id": "pg057_sec002",
+    "href": "pg057_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg058_sec001",
+    "href": "pg058_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
+  },
+  {
     "section_id": "pg058_sec002",
     "href": "pg058_sec002.html",
     "title": "Puno në klasë",
@@ -516,6 +873,20 @@
     "title": "2. Dita dhe Dielli prezantojnë projektin",
     "chapter_id": "pg005_n0041",
     "level": 2
+  },
+  {
+    "section_id": "pg059_sec002",
+    "href": "pg059_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg060_sec001",
+    "href": "pg060_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
   },
   {
     "section_id": "pg061_sec001",
@@ -539,6 +910,20 @@
     "level": 2
   },
   {
+    "section_id": "pg062_sec002",
+    "href": "pg062_sec002.html",
+    "title": "Mendo dhe përgjigju",
+    "chapter_id": "adt_think",
+    "level": 3
+  },
+  {
+    "section_id": "pg062_sec003",
+    "href": "pg062_sec003.html",
+    "title": "Pak historik për 1 Qershorin",
+    "chapter_id": "pg062_n0028",
+    "level": 3
+  },
+  {
     "section_id": "pg063_sec002",
     "href": "pg063_sec002.html",
     "title": "Puno në klasë",
@@ -560,10 +945,31 @@
     "level": 2
   },
   {
+    "section_id": "pg064_sec002",
+    "href": "pg064_sec002.html",
+    "title": "Hapat e punës",
+    "chapter_id": "pg064_n0005",
+    "level": 3
+  },
+  {
+    "section_id": "pg065_sec001",
+    "href": "pg065_sec001.html",
+    "title": "Lexo dhe mëso",
+    "chapter_id": "adt_learn",
+    "level": 3
+  },
+  {
     "section_id": "pg066_sec001",
     "href": "pg066_sec001.html",
     "title": "Bibliografi",
     "chapter_id": "pg066_n0002",
+    "level": 1
+  },
+  {
+    "section_id": "pg068_sec001",
+    "href": "pg068_sec001.html",
+    "title": "Katalogimi në botim – (CIP)",
+    "chapter_id": "pg068_n0003",
     "level": 1
   }
 ]

@@ -111,7 +111,38 @@ toc_new += [
     t('pg064_sec001', 'pg005_n0047', 2),
     t('pg066_sec001', 'pg066_n0002', 1),
 ]
-toc = toc_new
+# Every page needs its own entry: the reader's bar shows the entry's title and falls back to the generic
+# "Indeksi" for a page that has none. Pages not listed by hand above get one from their heading.
+import html as _html
+def _heading(sid):
+    """(heading text, its text id, part label or '') read from the page's <h1>."""
+    m = re.search(r'<h1[^>]*>(.*?)</h1>', PAGES[sid]['section'], re.S)
+    inner = m.group(1) if m else ''
+    part = re.search(r'<span class="bk-part"[^>]*>Pjesa (\d+ nga \d+)</span>', inner)
+    cid = re.search(r'data-id="([^"]+)"', m.group(0)) if m else None
+    text = re.sub(r'<span class="bk-part".*?</span>', '', inner, flags=re.S)
+    text = _html.unescape(re.sub(r'<[^>]+>', ' ', text))
+    return re.sub(r'\s+', ' ', text).strip(), (cid.group(1) if cid else sid), (part.group(1) if part else '')
+TOC_TITLE = {'pg005_sec001': 'Përmbajtja (vazhdim)', 'pg064_sec002': 'Hapat e punës'}  # headings that repeat the entry above them
+by_sid = {}
+for e in toc_new:
+    by_sid.setdefault(e['section_id'], []).append(e)
+assert [s for s in order if s in by_sid] == list(by_sid), 'hand-written contents entries are out of reading order'
+toc, in_lessons = [], False
+for sid in order:
+    head, cid, part = _heading(sid)
+    entries = by_sid.get(sid)
+    if entries:
+        in_lessons = in_lessons or any(e['level'] == 2 for e in entries)
+        if any(e['section_id'] == 'pg066_sec001' for e in entries): in_lessons = False
+    else:
+        assert head, sid
+        entries = [{'section_id': sid, 'href': sid + '.html', 'title': TOC_TITLE.get(sid, head), 'chapter_id': cid,
+                    'level': 3 if in_lessons else 1}]
+    if part:
+        entries[-1]['title'] += f' ({part})'
+    toc += entries
+assert {e['section_id'] for e in toc} == set(order)
 dump('content/toc.json', toc)
 
 # ---- sign language: each screen uses its own clip, content/i18n/sq/video/sl_<section_id>.mp4, when one exists ----
